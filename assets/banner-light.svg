@@ -12,6 +12,7 @@
     <rect x="226" y="208" width="104" height="38" rx="19" fill="#22c55e" opacity="0.18"/><text x="278" y="233" text-anchor="middle" fill="#1f2937">Energie</text>
     <rect x="342" y="208" width="124" height="38" rx="19" fill="#3b82f6" opacity="0.18"/><text x="404" y="233" text-anchor="middle" fill="#1f2937">3D-printen</text>
     <rect x="478" y="208" width="88" height="38" rx="19" fill="#a855f7" opacity="0.18"/><text x="522" y="233" text-anchor="middle" fill="#1f2937">Linux</text>
+    <rect x="578" y="208" width="146" height="38" rx="19" fill="#94a3b8" opacity="0.28"/><text x="651" y="233" text-anchor="middle" fill="#1f2937">Apple-fanboy</text>
   </g>
   <!-- sun -->
   <circle cx="1060" cy="78" r="34" fill="url(#sun)"/>

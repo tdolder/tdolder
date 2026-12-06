@@ -1,13 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Hoi, ik ben Theo – Informatieanalist, energie-liefhebber en maker" width="100%">
+  <img src="assets/banner-light.svg" alt="Hoi, ik ben Theo – Informatieanalist, energie-liefhebber, maker en Apple-fanboy" width="100%">
 </picture>
 
 Ik werk als informatieanalist en knutsel in mijn vrije tijd aan alles wat met **energie**, **Home Assistant**,
-**3D-printen** en **Linux** te maken heeft. Zonnepanelen, thuisbatterij, elektrische auto en laadpaal:
+**3D-printen** en **Linux** te maken heeft. En ja, ik ben een echte Apple-fanboy,
+ook als er Linux op die oude MacBook draait. Zonnepanelen, thuisbatterij, elektrische auto en laadpaal:
 als het te meten of te sturen is, komt het op een dashboard.
 
-*English: information analyst by day, maker by night. Home energy, Home Assistant, 3D printing and Linux on old Macs.*
+*English: information analyst by day, maker by night. Home energy, Home Assistant, 3D printing, Linux on old Macs, and a proud Apple fanboy.*
 
 ## Projecten
 
