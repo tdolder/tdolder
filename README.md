@@ -4,11 +4,11 @@
 </picture>
 
 Ik werk als informatieanalist en knutsel in mijn vrije tijd aan alles wat met **energie**, **Home Assistant**,
-**3D-printen** en **Linux** te maken heeft. En ja, ik ben een echte Apple-fanboy,
-ook als er Linux op die oude MacBook draait. Zonnepanelen, thuisbatterij, elektrische auto en laadpaal:
+**3D-printen** en **muziek** te maken heeft. En ja, ik ben een echte Apple-fanboy.
+Zonnepanelen, thuisbatterij, elektrische auto en laadpaal:
 als het te meten of te sturen is, komt het op een dashboard.
 
-*English: information analyst by day, maker by night. Home energy, Home Assistant, 3D printing, Linux on old Macs, and a proud Apple fanboy.*
+*English: information analyst by day, maker by night. Home energy, Home Assistant, 3D printing, music, and a proud Apple fanboy.*
 
 ## Projecten
 
@@ -23,12 +23,12 @@ als het te meten of te sturen is, komt het op een dashboard.
       dynamische stroomprijs, thuisbatterij, auto, klimaat en meer. Zonder build-stap, installeerbaar via HACS.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/tdolder/MacBook-Pro-with-Touch-Bar-t1-running-Fedora">
-        <img src="assets/macbook-touchbar.svg" alt="MacBook Pro met Touch Bar op Fedora">
+      <a href="https://github.com/tdolder/Pedal-Editor-for-M-Vave-Tank-Pro-std-firmware">
+        <img src="assets/pedal-editor.jpg" alt="Tank Pro op een oranje standaard naast een MacBook met de Pedal Editor">
       </a>
-      <h3><a href="https://github.com/tdolder/MacBook-Pro-with-Touch-Bar-t1-running-Fedora">MacBook Pro 2017 op Fedora</a></h3>
-      Touch Bar, audio, webcam en slaapstand werkend op een MacBook Pro 13" 2017 (T1) met Fedora en Linux 7.x.
-      Patches voor drivers die niet meer bouwden op de nieuwste kernels.
+      <h3><a href="https://github.com/tdolder/Pedal-Editor-for-M-Vave-Tank-Pro-std-firmware">Pedal Editor by Mr.Tee</a></h3>
+      Mac-app voor de M-VAVE Tank Pro met de originele firmware: presets, pedalen, versterkers en effecten
+      instellen op een getekend pedalboard. Met drums, looper en tuner, in het Engels en Nederlands.
     </td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@ als het te meten of te sturen is, komt het op een dashboard.
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" alt="Three.js">
       <img src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white" alt="Tauri">
-      <img src="https://img.shields.io/badge/Fedora-51A2DA?logo=fedora&logoColor=white" alt="Fedora">
+      <img src="https://img.shields.io/badge/Muziek-A855F7" alt="Muziek">
       <img src="https://img.shields.io/badge/3D--printen-FF6F00" alt="3D-printen">
     </td>
   </tr>
