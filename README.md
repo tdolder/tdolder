@@ -47,6 +47,7 @@ als het te meten of te sturen is, komt het op een dashboard.
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" alt="Three.js">
       <img src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white" alt="Tauri">
+      <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white" alt="Claude">
       <img src="https://img.shields.io/badge/Muziek-A855F7" alt="Muziek">
       <img src="https://img.shields.io/badge/3D--printen-FF6F00" alt="3D-printen">
     </td>
