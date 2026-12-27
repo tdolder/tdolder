@@ -10,7 +10,7 @@ als het te meten of te sturen is, komt het op een dashboard.
 
 *English: information analyst by day, maker by night. Home energy, Home Assistant, 3D printing, music, and a proud Apple fanboy.*
 
-## Projecten
+## Projecten:
 
 <table>
   <tr>
