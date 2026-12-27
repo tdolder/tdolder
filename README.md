@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Hoi, ik ben Theo – Informatieanalist, energie-liefhebber, maker en Apple-fanboy" width="100%">
+  <img src="assets/banner-light.svg" alt="Hoi, ik ben Theo – Informatieanalist, maker en Apple-fanboy" width="100%">
 </picture>
 
 Ik werk als informatieanalist en knutsel in mijn vrije tijd aan alles wat met **energie**, **Home Assistant**,
